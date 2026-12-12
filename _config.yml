@@ -1,0 +1,3 @@
+# Exclude Markdown source from GitHub Pages publishing so index.html serves at /
+exclude:
+  - index.md

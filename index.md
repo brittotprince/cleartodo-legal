@@ -2,7 +2,7 @@
 
 **Last updated:** December 12, 2026  
 **App Name:** Clear To Do  
-**App ID (Android):** `com.britt.cleartodo`
+**App ID (Android):** `com.horegallufinlabs.cleartodo`
 
 ---
 
